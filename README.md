@@ -39,6 +39,7 @@ Fire spread models (FSMs) are used to reproduce fire behavior and can simulate f
 <a id="Notebooks"></a>
 
 ### Cell2Fire + Uncertainty analysis
+- [Run_Cell2Fire_Canada.ipynb](notebooks/Run_Cell2Fire_Canada.ipynb): Portable step-by-step notebook to build and run Cell2Fire on the Canada Dogrib dataset.
 - [Execute_Cell2Fire_US.ipynb](notebooks/Execute_Cell2Fire_US.ipynb): Script to run Cell2Fire on homogeneous and heterogeneous landscapes in the U.S.
 - [Execute_Cell2Fire_Canada.ipynb](notebooks/Execute_Cell2Fire_Canada.ipynb): Script to run Cell2Fire on real landscapes in Canada (Dogrib Fire)
 - [uncertainty_canada.ipynb](notebooks/uncertainty_canada.ipynb): Cell2Fire simulations of the 2001 Dogrib Fire + Uncertainty analysis of weather data
